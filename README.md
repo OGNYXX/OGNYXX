@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Tervetuloa GitHubiini!
 
-<!--
-**OGNYXX/OGNYXX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Olen Nyxx – FiveM-kehittäjä
 
-Here are some ideas to get you started:
+Kehitän laadukkaita ja suorituskykyisiä **FiveM ESX -scriptejä** sekä moderneja **NUI-käyttöliittymiä** HTML-, CSS- ja JavaScript-teknologioilla.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Mitä teen?
+
+* 🔹 Räätälöidyt ESX-scriptit
+* 🎨 Modernit HTML/CSS/JavaScript NUI:t
+* ⚡ Optimoitu ja siisti koodi
+* 🛠️ Custom-järjestelmät palvelimille
+* 🚗 Ajoneuvo- ja tallijärjestelmät
+* 🏪 Kaupat, yritykset ja NPC-järjestelmät
+* 👮 Työt ja roolipelitoiminnot
+* 🎮 Minipelit
+* 📦 ox_inventory-integraatiot
+* 🎯 ox_target-tuki
+* 📚 ox_lib-tuki
+
+### 🛠️ Käyttämäni teknologiat
+
+* Lua
+* ESX
+* HTML
+* CSS
+* JavaScript
+* ox_lib
+* ox_target
+* ox_inventory
+* MySQL
+
+### 🎯 Tavoitteeni
+
+Tavoitteeni on kehittää moderneja, näyttäviä ja helposti muokattavia FiveM-resursseja, jotka ovat suorituskykyisiä ja tarjoavat laadukkaan pelikokemuksen.
+
+⭐ Kiitos vierailustasi! Toivottavasti löydät GitHubistani jotain hyödyllistä. Muista jättää tähti (⭐) projektille, jos pidit siitä!
