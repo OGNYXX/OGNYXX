@@ -1,3 +1,4 @@
+<img width="1600" height="1600" alt="tee-parempi" src="https://github.com/user-attachments/assets/7d05eeda-dbde-4bb5-a0ae-cf3e4bd07839" />
 # 👋 Tervetuloa GitHubiini!
 
 ## Olen Nyxx – FiveM-kehittäjä
