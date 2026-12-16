@@ -8,9 +8,9 @@ Kehitän laadukkaita ja suorituskykyisiä **FiveM ESX -scriptejä** sekä modern
 
 ### 📩 Ota yhteyttä
 
-**【entity-Discord¦canonical_name=Discord】:** `og_nyxx__`
+**DC:** `og_nyxx__`
 
-> Laita Discordissa viestiä jos haluat tilata scriptin, kysyä hinnasta tai tehdä yhteistyötä.
+> Laita DC:ssä viestiä jos haluat tilata scriptin, kysyä hinnasta tai tehdä yhteistyötä.
 
 ### 💻 Mitä teen?
 
